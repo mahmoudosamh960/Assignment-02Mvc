@@ -7,3 +7,4 @@ namespace Assinment_MVC2.Models
         public bool ShowRequestId => !string.IsNullOrEmpty(RequestId);
     }
 }
+
